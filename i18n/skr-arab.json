@@ -1,9 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
 	"purge": "پاک صاف کرو",
+	"purge-descriptionmsg": "سارے معمول دے ورقیاں تے پرج ٹیب شامل کریندا ہے جیڑھا کیش دی چھیتی صفائی دی اجازت ݙیندا ہے",
 	"purge-failed": "پاک صاف نی تھیا"
 }
